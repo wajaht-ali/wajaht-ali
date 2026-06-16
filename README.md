@@ -1,6 +1,6 @@
 <div align="center">
-  <h1>Hi there, I'm Wajahat 👋</h1>
-  <h3>Software Engineer @ mimAR Studios</h3>
+  <h1>Hi there, I'm Wajahat</h1>
+  <h3>Ex-Software Engineer @ mimAR Studios</h3>
   <p>Fullstack Developer | <b></b>Vyro AI Hackathon Winner 🏆</b> | Building CodeCommit 🚀</p>
 
   <p align="center">
