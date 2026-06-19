@@ -23,7 +23,7 @@
 - 🚀 Currently building **[CodeCommit](https://github.com/wajaht-ali/commit-client)**, a real-time collaborative code editor (Migrating to **Next.js & Shadcn UI**).
 - 💡 I love problem-solving, competitive programming, and open source contribution.
 - 💬 Ask me about **Web Engineering, System Architecture, Problem-solving, & Career Growth**.
-- ⚡ Fun fact: I'm the ice-breaker in the room, highly adaptive, and an extroverted developer!
+- ⚡ Ice breaker, Extrovert, and Adaptive mindset.
 
 <br/>
 
