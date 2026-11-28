@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Hi there, I'm Wajahat</h1>
-  <h3>Ex-Software Engineer @ mimAR Studios</h3>
-  <p>Fullstack Developer | <b></b>Vyro AI Hackathon Winner 🏆</b> | Building CodeCommit 🚀</p>
+  <h3>SDE @ HafizApp</h3>
+  <p>AI and Full stack Solutions Engineer | <b></b>Vyro AI Hackathon Winner 🏆</b> | Building CodeCommit 🚀</p>
 
   <p align="center">
     <a href="https://wajaht.vercel.app" target="_blank">
@@ -23,7 +23,7 @@
 - 🚀 Currently building **[CodeCommit](https://github.com/wajaht-ali/commit-client)**, a real-time collaborative code editor (Migrating to **Next.js & Shadcn UI**).
 - 💡 I love problem-solving, competitive programming, and open source contribution.
 - 💬 Ask me about **Web Engineering, System Architecture, Problem-solving, & Career Growth**.
-- ⚡ Ice breaker, Extrovert, and Adaptive mindset.
+- ⚡ Adaptive, Collaborative, and Problem solver.
 
 <br/>
 
